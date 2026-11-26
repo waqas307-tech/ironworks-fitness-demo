@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IronWorks Fitness — Austin, TX | Show Up. Put In The Work.</title>
+  <meta name="description" content="IronWorks Fitness is a neighbourhood gym on East 6th Street, Austin. Weights, classes and coaches who know your name. First week free for new members.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top strip: today's hours are filled in by script.js -->
+  <div class="topbar">
+    <p><span class="dot"></span> Open today: <strong id="today-hours">5:00 AM – 10:00 PM</strong> &nbsp;·&nbsp; 2410 East 6th Street, Austin, TX &nbsp;·&nbsp; (512) 555-0119</p>
+  </div>
+
+  <!-- Header: logo left, links right, sticks to the top while scrolling -->
+  <header class="site-header" id="site-header">
+    <a class="logo" href="#top" aria-label="IronWorks Fitness home">
+      <svg class="logo-mark" width="34" height="34" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.5 6.5v11M17.5 6.5v11M3.5 9v6M20.5 9v6M6.5 12h11" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+      <span>Iron<em>Works</em></span>
+    </a>
+    <button class="menu-button" id="menu-button" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="main-nav">
+      <a href="#pricing">Pricing</a>
+      <a href="#classes">Classes</a>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit Us</a>
+      <a class="call-button" href="tel:+15125550119">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        Join Now
+      </a>
+    </nav>
+  </header>
+
+  <!-- HERO: big photo, plain promise, two clear buttons -->
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <p class="hero-badge">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9 2.9-6z"/></svg>
+        4.7 — rated by 900+ members around East Austin
+      </p>
+      <h1>Show up.<br>Put in the work. <em>Get stronger.</em></h1>
+      <p class="hero-sub">IronWorks is a straightforward gym on East 6th Street. Plenty of weights, classes through the week, and coaches who will show you the ropes if you are just starting out.</p>
+      <div class="hero-buttons">
+        <a class="button" href="#pricing">See membership prices</a>
+        <a class="button button-ghost" href="tel:+15125550119">Call (512) 555-0119</a>
+      </div>
+      <div class="hero-chips">
+        <span>First week free</span>
+        <span>No joining fee this month</span>
+        <span>Free parking out front</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST POINTS: the four things people ask before joining -->
+  <section class="trust" aria-label="Good to know">
+    <div class="trust-grid">
+      <div class="trust-item">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3.5 8.5l7-4 10 5.5-7 4-10-5.5z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M6 15.5c1.8 1 3.8 1.5 6 1.5 3.9 0 7.5-1.6 8.5-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12.2" cy="9.3" r="2.1" stroke="currentColor" stroke-width="1.7"/></svg>
+        <h3>No joining fee this month</h3>
+        <p>Sign up in the next few weeks and the usual $49 joining fee is on us.</p>
+      </div>
+      <div class="trust-item">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>Open early to late</h3>
+        <p>Doors open at 5 AM on weekdays, so you can train before work or after it.</p>
+      </div>
+      <div class="trust-item">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="9" cy="8" r="3.2" stroke="currentColor" stroke-width="1.7"/><path d="M3.5 19.5c.6-3 2.8-4.5 5.5-4.5s4.9 1.5 5.5 4.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M15.5 5.4a3.2 3.2 0 0 1 0 5.9M17.8 15.3c1.5.7 2.4 2 2.7 4.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        <h3>All levels welcome</h3>
+        <p>First time in a gym or training for years — you will fit in here either way.</p>
+      </div>
+      <div class="trust-item">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M3.5 9.5h17M8 3v4M16 3v4M9 14l6 6M15 14l-6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        <h3>Cancel anytime</h3>
+        <p>Monthly plans run month to month. No long contract and no hard sell.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING: three simple plans, one marked most popular -->
+  <section class="section" id="pricing">
+    <p class="eyebrow">Membership</p>
+    <h2>Simple prices, <em>no surprises</em></h2>
+    <p class="section-intro">Every plan includes the full gym floor, lockers and showers. Classes are included on the monthly and annual plans.</p>
+
+    <div class="price-grid">
+      <article class="price-card reveal">
+        <h3>Day Pass</h3>
+        <p class="amount">$15<span> / day</span></p>
+        <p class="card-note">In town for a few days, or just want to try the place first.</p>
+        <ul class="check-list">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4.5 12.5l5 5L19.5 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Full gym floor for the day</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4.5 12.5l5 5L19.5 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Lockers and showers</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4.5 12.5l5 5L19.5 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>One class included</li>
+        </ul>
+        <a class="button button-outline" href="tel:+15125550119">Call to get a pass</a>
+      </article>
+
+      <article class="price-card popular reveal">
+        <p class="popular-tag">Most popular</p>
+        <h3>Monthly</h3>
+        <p class="amount">$39<span> / month</span></p>
+        <p class="card-note">Our regular plan. Come as often as you like, pause or cancel anytime.</p>
+        <ul class="check-list">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4.5 12.5l5 5L19.5 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Unlimited gym floor access</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4.5 12.5l5 5L19.5 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>All classes included</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4.5 12.5l5 5L19.5 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>One free session with a coach</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4.5 12.5l5 5L19.5 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Bring a friend on Fridays</li>
+        </ul>
+        <a class="button" href="tel:+15125550119">Join now</a>
+      </article>
+
+      <article class="price-card reveal">
+        <h3>Annual</h3>
+        <p class="amount">$349<span> / year</span></p>
+        <p class="card-note">The cheapest way to train all year — works out to about $29 a month.</p>
+        <ul class="check-list">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4.5 12.5l5 5L19.5 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Everything on the monthly plan</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4.5 12.5l5 5L19.5 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Two months free compared to monthly</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4.5 12.5l5 5L19.5 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Pause for up to a month if you travel</li>
+        </ul>
+        <a class="button button-outline" href="tel:+15125550119">Call to join</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- CLASSES: a small weekly schedule -->
+  <section class="section" id="classes">
+    <p class="eyebrow">Classes</p>
+    <h2>Classes through <em>the week</em></h2>
+    <p class="section-intro">Classes run about 45 minutes. Book at the front desk or just show up a few minutes early — most classes have room.</p>
+
+    <div class="schedule-wrap reveal">
+      <table class="schedule-table">
+        <thead>
+          <tr><th>Class</th><th>Days</th><th>Times</th><th>Coach</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Strength</strong><span>Barbell work and the basics, done properly.</span></td><td>Mon · Wed · Fri</td><td>6:00 AM &amp; 5:30 PM</td><td>Marcus</td></tr>
+          <tr><td><strong>Spin</strong><span>Indoor cycling at your own pace.</span></td><td>Tue · Thu · Sat</td><td>7:00 AM &amp; 12:15 PM</td><td>Alina</td></tr>
+          <tr><td><strong>Yoga</strong><span>Slow, steady stretching and breathing.</span></td><td>Mon · Wed · Sun</td><td>7:00 PM &amp; 10:00 AM (Sun)</td><td>Priya</td></tr>
+          <tr><td><strong>HIIT</strong><span>Short, hard circuits. Done in 40 minutes.</span></td><td>Tue · Thu · Sat</td><td>6:00 PM &amp; 11:00 AM (Sat)</td><td>Devon</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="schedule-note">New to classes? Tell the coach before it starts and they will keep an eye on you.</p>
+  </section>
+
+  <!-- OFFER: first week free for new members -->
+  <section class="offer reveal">
+    <div class="offer-inner">
+      <p class="offer-tag">New here?</p>
+      <h2>Your first week is free</h2>
+      <p>Seven days of the gym floor and classes, no card needed. If you like it, join. If not, no hard feelings.</p>
+      <a class="button button-dark" href="tel:+15125550119">Call to start your free week</a>
+    </div>
+  </section>
+
+  <!-- ABOUT: photo on one side, the story on the other -->
+  <section class="section story" id="about">
+    <div class="story-photo reveal"><img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?q=80&w=1400&auto=format&fit=crop" alt="Inside IronWorks Fitness — rows of equipment under low light"></div>
+    <div class="story-text reveal">
+      <p class="eyebrow">About us</p>
+      <h2>A neighbourhood gym, <em>not a chain</em></h2>
+      <p>IronWorks opened in 2016 in an old warehouse on East 6th Street. The idea was simple: a clean, well-kept gym where people from the neighbourhood could train without crowds, contracts or sales pitches.</p>
+      <p>Nine years on, the place has grown — more racks, a proper class studio, better showers — but the idea has not changed. The staff know most members by name, the music stays at a sensible volume, and the equipment gets fixed when it breaks, not months later.</p>
+      <div class="stats">
+        <div><b>2016</b><span>Opened on East 6th</span></div>
+        <div><b>1,800+</b><span>Members and counting</span></div>
+        <div><b>4.7</b><span>From 900+ reviews</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery strip: three photos of the floor and the classes -->
+  <section class="gallery" aria-label="Photos of the gym">
+    <img class="reveal" src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1200&auto=format&fit=crop" alt="A member training with dumbbells">
+    <img class="reveal" src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?q=80&w=1200&auto=format&fit=crop" alt="A member lifting a barbell">
+    <img class="reveal" src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?q=80&w=1200&auto=format&fit=crop" alt="Deadlift training on the gym floor">
+  </section>
+
+  <!-- REVIEWS: what members actually say -->
+  <section class="section" id="reviews">
+    <p class="eyebrow">Reviews</p>
+    <h2>What our members <em>actually say</em></h2>
+    <div class="review-grid">
+      <article class="review-card reveal">
+        <svg class="stars" width="110" height="20" viewBox="0 0 110 20" fill="currentColor" role="img" aria-label="Rated 5 out of 5 stars"><path d="M10 1.2l2.6 5.4 5.9.8-4.3 4.1 1.1 5.8L10 14.6l-5.3 2.7 1.1-5.8L1.5 7.4l5.9-.8L10 1.2zM32 1.2l2.6 5.4 5.9.8-4.3 4.1 1.1 5.8L32 14.6l-5.3 2.7 1.1-5.8-4.3-4.1 5.9-.8L32 1.2zM54 1.2l2.6 5.4 5.9.8-4.3 4.1 1.1 5.8L54 14.6l-5.3 2.7 1.1-5.8-4.3-4.1 5.9-.8L54 1.2zM76 1.2l2.6 5.4 5.9.8-4.3 4.1 1.1 5.8L76 14.6l-5.3 2.7 1.1-5.8-4.3-4.1 5.9-.8L76 1.2zM98 1.2l2.6 5.4 5.9.8-4.3 4.1 1.1 5.8L98 14.6l-5.3 2.7 1.1-5.8-4.3-4.1 5.9-.8L98 1.2z"/></svg>
+        <p>"I joined after my old gym kept raising prices. Here it is one fair price, the racks are free when I go, and nobody tries to sell me anything."</p>
+        <cite>— Daniel R., member since 2022</cite>
+      </article>
+      <article class="review-card reveal">
+        <svg class="stars" width="110" height="20" viewBox="0 0 110 20" fill="currentColor" role="img" aria-label="Rated 5 out of 5 stars"><path d="M10 1.2l2.6 5.4 5.9.8-4.3 4.1 1.1 5.8L10 14.6l-5.3 2.7 1.1-5.8L1.5 7.4l5.9-.8L10 1.2zM32 1.2l2.6 5.4 5.9.8-4.3 4.1 1.1 5.8L32 14.6l-5.3 2.7 1.1-5.8-4.3-4.1 5.9-.8L32 1.2zM54 1.2l2.6 5.4 5.9.8-4.3 4.1 1.1 5.8L54 14.6l-5.3 2.7 1.1-5.8-4.3-4.1 5.9-.8L54 1.2zM76 1.2l2.6 5.4 5.9.8-4.3 4.1 1.1 5.8L76 14.6l-5.3 2.7 1.1-5.8-4.3-4.1 5.9-.8L76 1.2zM98 1.2l2.6 5.4 5.9.8-4.3 4.1 1.1 5.8L98 14.6l-5.3 2.7 1.1-5.8-4.3-4.1 5.9-.8L98 1.2z"/></svg>
+        <p>"As a beginner I was nervous walking in. Marcus showed me how everything works in my first session and checks in on me still. Six months in and I am not quitting."</p>
+        <cite>— Alicia G., member since 2024</cite>
+      </article>
+      <article class="review-card reveal">
+        <svg class="stars" width="110" height="20" viewBox="0 0 110 20" fill="currentColor" role="img" aria-label="Rated 4 out of 5 stars"><path d="M10 1.2l2.6 5.4 5.9.8-4.3 4.1 1.1 5.8L10 14.6l-5.3 2.7 1.1-5.8L1.5 7.4l5.9-.8L10 1.2zM32 1.2l2.6 5.4 5.9.8-4.3 4.1 1.1 5.8L32 14.6l-5.3 2.7 1.1-5.8-4.3-4.1 5.9-.8L32 1.2zM54 1.2l2.6 5.4 5.9.8-4.3 4.1 1.1 5.8L54 14.6l-5.3 2.7 1.1-5.8-4.3-4.1 5.9-.8L54 1.2zM76 1.2l2.6 5.4 5.9.8-4.3 4.1 1.1 5.8L76 14.6l-5.3 2.7 1.1-5.8-4.3-4.1 5.9-.8L76 1.2z"/></svg>
+        <p>"Clean, close to home, and the 5 AM opening means I can train before my kids wake up. It gets busy around six in the evening, but mornings are perfect."</p>
+        <cite>— Tom W., member since 2021</cite>
+      </article>
+    </div>
+  </section>
+
+  <!-- VISIT: hours (today is highlighted by script.js) and how to find us -->
+  <section class="section visit" id="visit">
+    <div class="visit-card reveal">
+      <p class="eyebrow">Opening hours</p>
+      <h2>When we are open</h2>
+      <table class="hours-table" id="hours-table">
+        <tr data-days="1,2,3,4,5"><td>Monday – Friday</td><td>5:00 AM – 10:00 PM</td></tr>
+        <tr data-days="6"><td>Saturday</td><td>7:00 AM – 8:00 PM</td></tr>
+        <tr data-days="0"><td>Sunday</td><td>8:00 AM – 6:00 PM</td></tr>
+      </table>
+      <p class="today-note" id="today-note"></p>
+    </div>
+    <div class="visit-card reveal">
+      <p class="eyebrow">Find us</p>
+      <h2>2410 East 6th Street</h2>
+      <p class="address">Austin, TX 78702<br>Free parking out front · Bus 6 stops right on the corner</p>
+      <ul class="features">
+        <li>Showers, lockers and changing rooms</li>
+        <li>Personal training if you want a plan</li>
+        <li>Smoothie bar by the front desk</li>
+        <li>First visit is a tour, not a sales pitch</li>
+      </ul>
+      <a class="button" href="https://maps.google.com/?q=2410+East+6th+Street+Austin+TX" target="_blank" rel="noopener">Get directions on Google Maps</a>
+    </div>
+  </section>
+
+  <!-- CONTACT: call, email, or just walk in -->
+  <section class="section contact" id="contact">
+    <p class="eyebrow">Contact</p>
+    <h2>Talk to a person</h2>
+    <p class="section-intro">Questions about prices, classes or your first visit — call us, write to us, or walk in and ask at the front desk.</p>
+    <div class="contact-grid">
+      <div class="contact-card reveal">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+        <h3>Call the gym</h3>
+        <p><a href="tel:+15125550119">(512) 555-0119</a><br>Staffed hours, 8 AM – 8 PM daily.</p>
+      </div>
+      <div class="contact-card reveal">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M4 7.5l8 6 8-6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>Send an email</h3>
+        <p><a href="mailto:hello@ironworksfit.example">hello@ironworksfit.example</a><br>We reply within one working day.</p>
+      </div>
+      <div class="contact-card reveal">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-6.5-5.3-6.5-10.2A6.5 6.5 0 0 1 12 4a6.5 6.5 0 0 1 6.5 6.8C18.5 15.7 12 21 12 21z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="10.8" r="2.3" stroke="currentColor" stroke-width="1.7"/></svg>
+        <h3>Drop by</h3>
+        <p>2410 East 6th Street, Austin, TX 78702<br>Ask for a tour — it takes ten minutes.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p class="footer-logo">Iron<em>Works</em> Fitness</p>
+    <p>2410 East 6th Street, Austin, TX 78702 · (512) 555-0119 · Open 7 days a week</p>
+    <p class="footer-social">
+      <a href="#" aria-label="IronWorks Fitness on Instagram">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.8" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.15" fill="currentColor"/></svg>
+        Instagram
+      </a>
+      <a href="#" aria-label="IronWorks Fitness on Facebook">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14.5 8.5V7c0-.8.2-1.2 1.3-1.2H17V3h-2.6C11.7 3 11 4.8 11 7v1.5H8.5V12H11v9h3.5v-9h2.4l.6-3.5h-3z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        Facebook
+      </a>
+    </p>
+    <p class="footer-small">© <span id="year">2026</span> IronWorks Fitness. Demo website — a fictional gym, made as a design sample.</p>
+  </footer>
+
+  <!-- Sticky call button on phones: one tap and the customer is calling -->
+  <a class="sticky-call" href="tel:+15125550119">
+    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+    Call the gym
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
